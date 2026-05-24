@@ -1,0 +1,6 @@
+{
+  "name": "SRB AI - Smart Resume Builder",
+  "description": "An AI-powered smart resume builder that generates highly optimized, ATS-friendly resumes tailored to specific job descriptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
